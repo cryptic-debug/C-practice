@@ -2,8 +2,8 @@
 #include <string.h>
 #include <stdbool.h>
 int main(){
-
-    int age ;
+    // Code 1
+    /* int age ;
 
     printf("Enter your age: ");
     scanf("%d", &age);
@@ -18,17 +18,19 @@ int main(){
         printf("you  are a newborn");
     }else{
         printf("You are a minor");
-    } 
+    } */
     
-     bool isstudent =  1 ;
+    // Code 2
+     /* bool isstudent =  1 ;
 
     if(isstudent == true){
         printf("you are a student");
     }else{
         printf("You are not a student");
-    } 
+    } */
 
-    char name[50] = "";
+    // Code 3
+    /* char name[50] = "";
 
     printf("Enter your name : ");
     fgets(name, sizeof(name), stdin);
@@ -38,7 +40,7 @@ int main(){
         printf("u did not enter your name");
     }else{
         printf("Hello %s", name);
-    }
+    } */
 
 return 0;
 }

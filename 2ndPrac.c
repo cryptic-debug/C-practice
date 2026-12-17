@@ -1,6 +1,8 @@
 #include <stdio.h>
 #include <string.h>
 
+// Mad Libs Game
+
 int main(){
 
     char noun[50];

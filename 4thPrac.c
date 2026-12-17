@@ -1,5 +1,8 @@
 #include <stdio.h>
 #include <math.h>
+
+// Compound Interest calculator
+
 int main(){
     
 double principal = 0.0;
